@@ -21,5 +21,5 @@
 	new->prev = NULL;
 	new->next = *head;
 	*head = new;
-	return (dlistint *new);
+	return (new);
 }
