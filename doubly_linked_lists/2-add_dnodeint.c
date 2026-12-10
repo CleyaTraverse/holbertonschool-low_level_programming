@@ -9,11 +9,10 @@
  *
  * Return: adress of the new node
  */
- dlistint_t *add_dnodeint(dlistint_t **head, const int n)
- {
+dlistint_t *add_dnodeint(dlistint_t **head, const int n)
+{
 	dlistint_t *new;
-	
-	new = malloc(sizeof(dlistint_t));
+		new = malloc(sizeof(dlistint_t));
 	if (new == NULL)
 		return (NULL);
 
@@ -23,7 +22,7 @@
 	{
 		(*head)->prev = new;
 		new->next = *head;
- 	}
+	}
 	if (*head == NULL)
 		new->next = NULL;
 	*head = new;
