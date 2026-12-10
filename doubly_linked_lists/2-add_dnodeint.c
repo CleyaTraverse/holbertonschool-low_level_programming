@@ -20,7 +20,12 @@
 	new->n = n;
 	new->prev = NULL;
 	if (*head != NULL)
+	{
+		(*head)->prev = new;
 		new->next = *head;
+ 	}
+	if (*head == NULL)
+		new->next = NULL;
 	*head = new;
 	return (new);
 }
