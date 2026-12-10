@@ -4,7 +4,7 @@
 /**
  * add_dnodeint - adds a node at the beginning of a dlist
  *
- * @**head: pointer of pointer head
+ * @head: pointer of pointer head
  * @n: int to put in the node in the n field
  *
  * Return: adress of the new node
